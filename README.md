@@ -1,3 +1,5 @@
+<!-- Add btc-qr.png (saved from Sparrow's Receive tab) next to this file in the same repository. -->
+
 # 👋 ShopNGF
 
 Security automation, homelab tooling, and self-hosted infrastructure projects.
@@ -44,4 +46,14 @@ Security automation, homelab tooling, and self-hosted infrastructure projects.
 
 If my projects helped you or saved you time, consider supporting future development:
 
-👉 https://paypal.me/ShopNGF
+- 👉 **GitHub Sponsors:** https://github.com/sponsors/ngfblog
+- 👉 **PayPal:** https://paypal.me/ShopNGF
+- 👉 **Bitcoin (on-chain):**
+
+```
+bc1qh8tmfqr4fzjmz0cs7zwld9hgcs9fhv2lrg4s9h
+```
+
+<img src="btc-qr.png" alt="Bitcoin donation QR code" width="180" height="180">
+
+<sub>Always verify that the Bitcoin address matches the one shown on this profile before sending. Thank you!</sub>
