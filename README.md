@@ -46,7 +46,6 @@ Security automation, homelab tooling, and self-hosted infrastructure projects.
 
 If my projects helped you or saved you time, consider supporting future development:
 
-- 👉 **GitHub Sponsors:** https://github.com/sponsors/ngfblog
 - 👉 **PayPal:** https://paypal.me/ShopNGF
 - 👉 **Bitcoin (on-chain):**
 
