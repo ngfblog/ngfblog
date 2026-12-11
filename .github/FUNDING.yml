@@ -1,1 +1,7 @@
-
+# Place this file at .github/FUNDING.yml in any repository
+# (or in a public repo named ".github" to apply it to all your repos).
+#
+# "github" adds the Sponsor button once GitHub Sponsors is enabled for your account.
+# "custom" adds extra links to the Sponsor dialog (PayPal and the profile page with the Bitcoin address).
+github: ngfblog
+custom: ["https://paypal.me/ShopNGF", "https://github.com/ngfblog"]
